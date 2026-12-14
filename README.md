@@ -54,27 +54,29 @@ The dashboard provides an overview of business performance through key performan
 - Revenue and profit trends can be compared month by month.
 - Sales performance can be explored across different countries, regions, and channels.
 
+
 ##  Dashboard Preview
 
-![Excel Sales Dashboard](Screenshots/Sales_Dashboard_Preview.png)
+![Trendssembly Excel Sales Dashboard](Screenshots/Sales_Dashboard_Preview.webp)    
+
+## 📥 Download Excel Dashboard
+
+Click below to download the complete Excel dashboard:
+
+[⬇️ Download Excel Sales Dashboard](Dashboard/Trendssembly_Sales_Dashboard.xlsx)
 
 ##  Repository Structure
-
-```text
 trendssembly-excel-sales-dashboard/
 │
 ├── Dashboard/
 │   └── Trendssembly_Sales_Dashboard.xlsx
 │
-├── Dataset/
-│   └── Sales_Data.xlsx
-│
 ├── Screenshots/
-│   └── Sales_Dashboard_Preview.png
+│   └── Sales_Dashboard_Preview.webp
 │
-├── README.md
-└── .gitignore
-```
+└── README.md
+
+
 
 ##  How to Use
 
