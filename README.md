@@ -69,7 +69,7 @@ Click below to download the complete Excel dashboard:
 trendssembly-excel-sales-dashboard/
 │
 ├── Dashboard/
-│   └── Trendssembly_Sales_Dashboard.xlsx
+│   └── Trendssembly_sales_dashboard.xlsx
 │
 ├── Screenshots/
 │   └── Sales_Dashboard_Preview.webp
