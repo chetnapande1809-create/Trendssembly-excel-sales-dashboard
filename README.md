@@ -56,8 +56,9 @@ The dashboard provides an overview of business performance through key performan
 
 ##  Dashboard Preview
 
-![Trendssembly Sales Dashboard](./Screenshots/Exel%20Sales%20Dashboard-1.webp
-![Trendssembly Sales Dashboard](./Exel%20Sales%20Dashboard-1.webp)
+Click below to download the complete Excel dashboard:
+
+[⬇️ Download Excel Sales Dashboard](Dashboard/Trendssembly_Sales_Dashboard.xlsx)
 
 ##  Repository Structure
 
