@@ -27,7 +27,7 @@ The dashboard provides an overview of business performance through key performan
 | Total COGS | ₹1,03,117 |
 | Total Orders | 792 |
 
-## Dashboard Features
+##  Dashboard Features
 
 1. **Revenue and Profit by Month:** Tracks monthly revenue and gross profit.
 2. **Top Countries by Revenue:** Compares revenue generated across countries.
@@ -54,29 +54,27 @@ The dashboard provides an overview of business performance through key performan
 - Revenue and profit trends can be compared month by month.
 - Sales performance can be explored across different countries, regions, and channels.
 
-
 ##  Dashboard Preview
 
-![Trendssembly Excel Sales Dashboard](Screenshots/Sales_Dashboard_Preview.webp)    
-
-## 📥 Download Excel Dashboard
-
-Click below to download the complete Excel dashboard:
-
-[⬇️ Download Excel Sales Dashboard](Dashboard/Trendssembly_Sales_Dashboard.xlsx)
+![Excel Sales Dashboard](Screenshots/Sales_Dashboard_Preview.png)
 
 ##  Repository Structure
+
+```text
 trendssembly-excel-sales-dashboard/
 │
 ├── Dashboard/
-│   └── Trendssembly_sales_dashboard.xlsx
+│   └── Trendssembly_Sales_Dashboard.xlsx
+│
+├── Dataset/
+│   └── Sales_Data.xlsx
 │
 ├── Screenshots/
-│   └── Sales_Dashboard_Preview.webp
+│   └── Sales_Dashboard_Preview.png
 │
-└── README.md
-
-
+├── README.md
+└── .gitignore
+```
 
 ##  How to Use
 
@@ -94,11 +92,6 @@ Aspiring Data Analyst
 Skills: Microsoft Excel | Data Analysis | Data Visualization
 
 ##  Acknowledgement
-
-This project was created as part of my learning journey in data analytics to develop practical skills in Excel-based reporting and dashboard creation.
-
-If you find this project useful, feel free to star ⭐ this repository!
-
 
 This project was created as part of my learning journey in data analytics to develop practical skills in Excel-based reporting and dashboard creation.
 
